@@ -1,0 +1,9 @@
+{
+  "name": "drape60-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "sync": "node sync.js", "test": "node --test test/sync.test.mjs" },
+  "dependencies": { "pg": "^8.13.0" },
+  "devDependencies": { "@electric-sql/pglite": "^0.2.0" }
+}

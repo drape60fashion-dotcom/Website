@@ -1,0 +1,11 @@
+name = "drape60-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+# Put the API on your own address (replace with your real domain, which must be on Cloudflare):
+routes = [{ pattern = "api.drape60fashion.online", custom_domain = true }]
+
+[vars]
+ALLOWED_ORIGINS = "https://www.drape60fashion.online,https://drape60fashion.online,https://store.drape60fashion.online,https://admin.drape60fashion.online"
+BOOT_CACHE_SECONDS = "30"
+EDGE_AUTH = "0"
+# Secrets are set with:  npx wrangler secret put APPS_SCRIPT_URL   and   npx wrangler secret put TOKEN_SECRET
